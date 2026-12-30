@@ -1,0 +1,68 @@
+/*
+ * Design tokens : DA « Papier et lumière » de PRISCA (docs/da/HANDOFF-FORGE.md).
+ * Source unique des couleurs, polices, espacements et du motion.
+ * Les composants n'utilisent que ces variables (aucune couleur en dur ailleurs,
+ * à l'exception des fallbacks de l'export).
+ */
+:root {
+  --ik-bg: #F4EEE4;
+  --ik-surface: #FBF8F2;
+  --ik-ink: #2B2622;
+  --ik-muted: #5E554D;
+  --ik-line: #D9CFC0;
+  --ik-aime: #D9644A;
+  --ik-bon: #3F5A8A;
+  --ik-monde: #6E8B5B;
+  --ik-paye: #D9A441;
+  --ik-aimeT: #A8412B;
+  --ik-bonT: #3F5A8A;
+  --ik-mondeT: #4A6340;
+  --ik-payeT: #7A5512;
+  --ik-accent: #2B2622;
+  /* v1.1 : encres foncées réservées aux textes posés DANS le diagramme (fond teinté). */
+  --ik-aimeD: #8A3523;
+  --ik-bonD: #334970;
+  --ik-mondeD: #425839;
+  --ik-payeD: #785312;
+  --ik-inkD: #0E0C0A;
+  --ik-danger: #A3311F;          /* ajout FORGE : action destructive, 6,0:1 sur bg */
+  --ik-underline: var(--ik-paye); /* soulignement des variables de la phrase */
+  --ik-dots: rgba(43, 38, 34, .035);
+  --ik-scrim: rgba(43, 38, 34, .42);
+  --ik-focus: var(--ik-bon);
+
+  --ik-font-display: 'Fraunces', Georgia, serif;
+  --ik-font-ui: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ik-soft: 50;
+  --ik-fs-display: clamp(2.25rem, 1.6rem + 3vw, 4rem);
+  --ik-fs-h1: clamp(1.75rem, 1.4rem + 1.6vw, 2.75rem);
+  --ik-fs-h2: clamp(1.375rem, 1.2rem + .8vw, 1.875rem);
+  --ik-fs-body: 1.0625rem;
+  --ik-fs-small: .875rem;
+  --ik-fs-label: .8125rem;
+  --ik-lh-tight: 1.12;
+  --ik-lh-body: 1.55;
+
+  --ik-space-1: 4px; --ik-space-2: 8px; --ik-space-3: 12px; --ik-space-4: 16px;
+  --ik-space-5: 24px; --ik-space-6: 32px; --ik-space-7: 48px; --ik-space-8: 72px;
+  --ik-radius-s: 10px; --ik-radius-m: 18px; --ik-radius-pill: 999px;
+  --ik-target-min: 48px;
+  --ik-btn-h: 52px;
+  --ik-chip-h: 44px;
+  --ik-content-max: 640px;
+  --ik-wide-max: 1200px;
+  --ik-shadow: 0 1px 2px rgba(43, 38, 34, .06), 0 8px 24px rgba(43, 38, 34, .06);
+
+  --ik-dur-xs: 120ms; --ik-dur-s: 220ms; --ik-dur-m: 420ms; --ik-dur-l: 700ms; --ik-dur-xl: 1200ms;
+  --ik-stagger: 120ms; --ik-stagger-s: 80ms;
+  --ik-breath: 4s;
+  --ik-ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ik-ease-inout: cubic-bezier(.65, 0, .35, 1);
+  --ik-ease-breath: cubic-bezier(.45, 0, .55, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ik-dur-xs: 1ms; --ik-dur-s: 1ms; --ik-dur-m: 1ms; --ik-dur-l: 1ms; --ik-dur-xl: 1ms;
+    --ik-stagger: 0ms; --ik-stagger-s: 0ms;
+  }
+}

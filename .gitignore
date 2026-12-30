@@ -1,0 +1,16 @@
+node_modules
+dist
+.vercel
+.env*
+test-results
+*.log
+
+# Exclude dependencies, generated files, and local secrets
+.next/
+build/
+out/
+.env
+*.pem
+*.key
+*.tsbuildinfo
+.DS_Store

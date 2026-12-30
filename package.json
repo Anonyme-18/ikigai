@@ -1,0 +1,39 @@
+{
+  "name": "ikigai",
+  "version": "0.2.3",
+  "private": true,
+  "type": "module",
+  "description": "Parcours Ikigai 100 % local : réponses stockées dans le navigateur, fiche exportée en PDF/PNG côté client.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p . && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit -p .",
+    "test": "vitest run",
+    "e2e": "node tests/e2e.mjs",
+    "screens": "node scripts/screens.mjs",
+    "serve:test": "node scripts/serve.mjs",
+    "e2e:v2": "node tests/e2e-v2.mjs",
+    "e2e:share": "node tests/e2e-share.mjs",
+    "sheet:proches": "node scripts/sheet-proches.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.3.0",
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "html-to-image": "^1.11.13",
+    "jspdf": "^4.2.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "jsdom": "^29.1.1",
+    "lighthouse": "^12.8.2",
+    "playwright": "^1.64.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4",
+    "vitest": "^4.1.12"
+  }
+}

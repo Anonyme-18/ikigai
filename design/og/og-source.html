@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- Source de l'image Open Graph (1200×630). Rendu : node design/og/render.mjs → public/og.png et public/og-ami.png -->
+<html lang="fr"><head><meta charset="utf-8" />
+<style>
+  @font-face { font-family: 'Fraunces'; src: url('../../public/fonts/fraunces-latin-soft-normal.woff2') format('woff2'); font-weight: 100 900; }
+  @font-face { font-family: 'Fraunces'; font-style: italic; src: url('../../public/fonts/fraunces-latin-soft-italic.woff2') format('woff2'); font-weight: 100 900; }
+  @font-face { font-family: 'Figtree'; src: url('../../public/fonts/figtree-latin-wght-normal.woff2') format('woff2'); font-weight: 300 900; }
+  :root { --bg: #F4EEE4; --ink: #2A2420; --muted: #6B625A; --aime: #D9644A; --bon: #3F5A8A; --monde: #6E8B5B; --paye: #D9A441; }
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; }
+  body { background: var(--bg); background-image: radial-gradient(rgba(42,36,32,.06) 1px, transparent 1px); background-size: 6px 6px;
+         color: var(--ink); font-family: 'Figtree', sans-serif; display: grid; grid-template-columns: 1fr 470px; align-items: center; padding: 0 70px 0 84px; overflow: hidden; }
+  .label { font-size: 20px; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
+  h1 { font-family: 'Fraunces', serif; font-weight: 400; font-variation-settings: 'SOFT' 100; font-size: 108px; line-height: .98; letter-spacing: -.015em; margin: 22px 0 26px; }
+  h1 em { font-style: italic; }
+  p { font-size: 31px; line-height: 1.32; color: var(--muted); max-width: 560px; }
+  .foot { margin-top: 38px; display: flex; gap: 18px; align-items: center; font-size: 22px; color: var(--ink); font-weight: 600; }
+  .logo { font-family: 'Fraunces', serif; font-style: italic; font-size: 34px; font-weight: 400; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); }
+  svg { width: 470px; height: 470px; }
+  circle { mix-blend-mode: multiply; stroke-width: 2.2; fill-opacity: .42; }
+</style></head>
+<body data-variant="site">
+  <div>
+    <div class="label" id="kicker">Un parcours en 4 étapes</div>
+    <h1 id="title">Trouve ton <em>ikigai</em></h1>
+    <p id="sub">Ce que tu aimes, ce pour quoi tu es doué·e, ce dont le monde a besoin, ce qui peut te faire vivre.</p>
+    <div class="foot"><span class="logo">ikigai</span><span class="dot"></span><span id="meta">Gratuit · sans compte · fiche A4</span></div>
+  </div>
+  <svg viewBox="0 0 470 470" aria-hidden="true">
+    <g style="isolation:isolate">
+      <circle cx="235" cy="150" r="118" fill="#D9644A" stroke="#D9644A" />
+      <circle cx="150" cy="235" r="118" fill="#3F5A8A" stroke="#3F5A8A" />
+      <circle cx="320" cy="235" r="118" fill="#6E8B5B" stroke="#6E8B5B" />
+      <circle cx="235" cy="320" r="118" fill="#D9A441" stroke="#D9A441" />
+    </g>
+    <text x="235" y="246" text-anchor="middle" font-family="Fraunces" font-style="italic" font-size="34" fill="#2A2420">ikigai</text>
+  </svg>
+  <script>
+    if (location.hash === '#ami') {
+      document.body.dataset.variant = 'ami';
+      document.getElementById('kicker').textContent = 'Une personne proche te demande :';
+      document.getElementById('title').innerHTML = 'Comment me vois-tu, <em>vraiment&#8239;?</em>';
+      document.getElementById('title').style.fontSize = '84px';
+      document.getElementById('sub').textContent = 'Cinq questions, sans compte. Tes réponses sont chiffrées : seule cette personne pourra les lire.';
+      document.getElementById('meta').textContent = 'Réponse chiffrée · facultative';
+    }
+  </script>
+</body></html>

@@ -1,0 +1,22 @@
+/* Polices auto-hébergées (OFL), sous-ensemble latin uniquement. Aucune requête tierce. */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('/fonts/fraunces-latin-soft-normal.woff2') format('woff2-variations'), url('/fonts/fraunces-latin-soft-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('/fonts/fraunces-latin-soft-italic.woff2') format('woff2-variations'), url('/fonts/fraunces-latin-soft-italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300 900;
+  src: url('/fonts/figtree-latin-wght-normal.woff2') format('woff2-variations'), url('/fonts/figtree-latin-wght-normal.woff2') format('woff2');
+}
